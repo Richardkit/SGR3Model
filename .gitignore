@@ -18,3 +18,11 @@ RAG_agentic/**/evaluate/
 !RAG_baseline_Qwen3/evaluate/
 RAG_baseline_Qwen3/evaluate/**
 !RAG_baseline_Qwen3/evaluate/*.py
+
+# Generated results, intermediate data, and editor workspaces
+/RAG_baseline_Qwen3/sammary/
+/RAG_baseline_Qwen3/baseline_note_guide_script/all_base_scans_captions.jsonl
+/sgr3/reports/
+/3DSSG/equip/blurry/
+/3DSSG/embedding_and_indexing/classes160_sbert.npz
+*.code-workspace
